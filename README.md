@@ -4,7 +4,7 @@ I'm **shengsheng** ([showx](https://github.com/showx)). I've been shipping small
 
 Started with PHP frameworks and LNMP setups. These days it's mostly Go, Rust, desktop tools, and local AI.
 
-- 🔭 Now: Git GUI, PDF tools, WeChat bots, packet capture, LoRA / video
+- 🔭 Now: Clash proxy, system HUD, Git GUI, PDF tools, WeChat bots
 - 🌱 Stack: Go / Rust / PHP / Python / Vue / C# / Swift
 - 📫 Site: [www.shengsheng.net](https://www.shengsheng.net)
 - 📍 China · silang
@@ -13,14 +13,19 @@ Started with PHP frameworks and LNMP setups. These days it's mostly Go, Rust, de
 
 ## Snapshots
 
-Only a few repos have real UI shots. These three are worth showing.
-
-<p align="center">
-  <a href="https://github.com/showx/aishow"><img src="https://raw.githubusercontent.com/showx/aishow/main/docs/screenshots/studio.png" alt="aishow studio" width="820" /></a><br/>
-  <sub><b>aishow</b> — local MiniMax-H3 video studio</sub>
-</p>
+Only a few repos have real UI shots. These four are worth showing.
 
 <table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/showx/aishow"><img src="https://raw.githubusercontent.com/showx/aishow/main/docs/screenshots/studio.png" alt="aishow studio" /></a><br/>
+      <sub><b>aishow</b> — local MiniMax-H3 video studio</sub>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/showx/tipshow"><img src="https://raw.githubusercontent.com/showx/tipshow/master/docs/screenshots/overview.png" alt="tipshow HUD" /></a><br/>
+      <sub><b>tipshow</b> — always-on system HUD</sub>
+    </td>
+  </tr>
   <tr>
     <td width="50%" valign="top">
       <a href="https://github.com/showx/FeishuShow"><img src="https://raw.githubusercontent.com/showx/FeishuShow/master/docs/today.png" alt="FeishuShow today radar" /></a><br/>
@@ -52,12 +57,12 @@ Only a few repos have real UI shots. These three are worth showing.
 
 | Project | What it is |
 | --- | --- |
+| [ClashShow](https://github.com/showx/ClashShow) | Slim Clash-compatible proxy: HTTP/SOCKS5 and rule routing |
+| [tipshow](https://github.com/showx/tipshow) | Host monitor CLI, plus a always-on Rust HUD |
 | [gitshow](https://github.com/showx/gitshow) | Small Git desktop client: stage, commit, history, push |
 | [pdf2img](https://github.com/showx/pdf2img) | Windows GUI: PDF to images, plus image compression |
 | [WeixinClawBot](https://github.com/showx/WeixinClawBot) | Send WeChat texts via the official iLink ClawBot API |
 | [TcpShow](https://github.com/showx/TcpShow) | HTTP/HTTPS sniffer, Charles-style, native desktop |
-| [LoraShow](https://github.com/showx/LoraShow) | Hands-on path from training loops to video LoRA |
-| [PokerShow](https://github.com/showx/PokerShow) | Local Texas Hold'em sandbox: replay a hand with a seed |
 | [anywaycms](https://github.com/showx/anywaycms) | Multi-site CMS: one admin, many domains (Go + Vue) |
 | [compareshow](https://github.com/showx/compareshow) | Native folder diff for local and SFTP |
 
@@ -75,6 +80,7 @@ One capability per repo. Names end with `show`.
 **Ops**
 
 - [valilnmp](https://github.com/showx/valilnmp) · [cronshow](https://github.com/showx/cronshow) · [dockershow](https://github.com/showx/dockershow)
+- [ClashShow](https://github.com/showx/ClashShow) · [tipshow](https://github.com/showx/tipshow) · [TcpShow](https://github.com/showx/TcpShow)
 - [jenshow](https://github.com/showx/jenshow) · [monitorshow](https://github.com/showx/monitorshow) · [servershow](https://github.com/showx/servershow) · [statshow](https://github.com/showx/statshow) · [cmdshow](https://github.com/showx/cmdshow)
 
 **Data**
