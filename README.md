@@ -4,7 +4,7 @@ I'm **shengsheng** ([showx](https://github.com/showx)). I've been shipping small
 
 Started with PHP frameworks and LNMP setups. These days it's mostly Go, Rust, desktop tools, and local AI.
 
-- 🔭 Now: Clash proxy, system HUD, Git GUI, PDF tools, WeChat bots
+- 🔭 Now: Git GUI, WeChat ClawBot, system HUD, Clash proxy
 - 🌱 Stack: Go / Rust / PHP / Python / Vue / C# / Swift
 - 📫 Site: [www.shengsheng.net](https://www.shengsheng.net)
 - 📍 China · silang
@@ -28,8 +28,8 @@ Only a few repos have real UI shots. These four are worth showing.
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://github.com/showx/FeishuShow"><img src="https://raw.githubusercontent.com/showx/FeishuShow/master/docs/today.png" alt="FeishuShow today radar" /></a><br/>
-      <sub><b>FeishuShow</b> — today's Feishu radar and meeting notes</sub>
+      <a href="https://github.com/showx/gitshow"><img src="https://raw.githubusercontent.com/showx/gitshow/master/docs/images/changes.png" alt="GitShow changes view" /></a><br/>
+      <sub><b>gitshow</b> — compact Git desktop client</sub>
     </td>
     <td width="50%" valign="top">
       <a href="https://github.com/showx/diskshow"><img src="https://raw.githubusercontent.com/showx/diskshow/master/docs/screenshot.png" alt="diskshow treemap" /></a><br/>
@@ -57,11 +57,11 @@ Only a few repos have real UI shots. These four are worth showing.
 
 | Project | What it is |
 | --- | --- |
-| [ClashShow](https://github.com/showx/ClashShow) | Slim Clash-compatible proxy: HTTP/SOCKS5 and rule routing |
+| [gitshow](https://github.com/showx/gitshow) | Windows Git client: stage, diff, commit, history, push |
+| [WeixinClawBot](https://github.com/showx/WeixinClawBot) | Desktop WeChat sender via iLink ClawBot, with scheduled jobs |
 | [tipshow](https://github.com/showx/tipshow) | Host monitor CLI, plus a always-on Rust HUD |
-| [gitshow](https://github.com/showx/gitshow) | Small Git desktop client: stage, commit, history, push |
+| [ClashShow](https://github.com/showx/ClashShow) | Slim Clash-compatible proxy: HTTP/SOCKS5 and rule routing |
 | [pdf2img](https://github.com/showx/pdf2img) | Windows GUI: PDF to images, plus image compression |
-| [WeixinClawBot](https://github.com/showx/WeixinClawBot) | Send WeChat texts via the official iLink ClawBot API |
 | [TcpShow](https://github.com/showx/TcpShow) | HTTP/HTTPS sniffer, Charles-style, native desktop |
 | [anywaycms](https://github.com/showx/anywaycms) | Multi-site CMS: one admin, many domains (Go + Vue) |
 | [compareshow](https://github.com/showx/compareshow) | Native folder diff for local and SFTP |
