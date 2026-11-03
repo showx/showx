@@ -2,10 +2,10 @@
 
 I'm **shengsheng** ([showx](https://github.com/showx)). I've been shipping small open-source tools since 2012, usually named `*show`: something you can run, fork, and keep.
 
-Started with PHP frameworks and LNMP setups. These days it's mostly Go, Rust, desktop tools, and local AI.
+Started with PHP frameworks and LNMP setups. These days it's mostly Go and Rust, desktop tools, local AI, and hardware experiments.
 
-- 🔭 Now: Git GUI, WeChat ClawBot, system HUD, Clash proxy
-- 🌱 Stack: Go / Rust / PHP / Python / Vue / C# / Swift
+- 🔭 Now: Windows endpoint auditing, Game Boy on Kindle, macOS screenshot tools
+- 🌱 Stack: Go / Rust / C / PHP / Python / Vue / C# / Swift
 - 📫 Site: [www.shengsheng.net](https://www.shengsheng.net)
 - 📍 China · silang
 
@@ -13,9 +13,19 @@ Started with PHP frameworks and LNMP setups. These days it's mostly Go, Rust, de
 
 ## Snapshots
 
-Only a few repos have real UI shots. These four are worth showing.
+A few tools in action, plus a UI preview from the Kindle project.
 
 <table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/showx/kindleboy"><img src="https://raw.githubusercontent.com/showx/kindleboy/master/docs/images/gameboy-ui.png" alt="kindleboy game list, game, and pause menu UI preview" /></a><br/>
+      <sub><b>kindleboy</b> — Game Boy UI preview for Kindle KT3</sub>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/showx/ScreenshotPaper"><img src="https://raw.githubusercontent.com/showx/ScreenshotPaper/master/docs/home.png" alt="ScreenshotPaper main window on macOS" /></a><br/>
+      <sub><b>ScreenshotPaper</b> — floating screenshot stickers for macOS</sub>
+    </td>
+  </tr>
   <tr>
     <td width="50%" valign="top">
       <a href="https://github.com/showx/aishow"><img src="https://raw.githubusercontent.com/showx/aishow/main/docs/screenshots/studio.png" alt="aishow studio" /></a><br/>
@@ -55,22 +65,26 @@ Only a few repos have real UI shots. These four are worth showing.
 
 ## Recent
 
+Selected projects updated in October 2026. Reviewed November 3, 2026.
+
 | Project | What it is |
 | --- | --- |
+| [GuardShow](https://github.com/showx/GuardShow) | Early-stage Windows endpoint audit agent and API: process, file, USB, and network events |
+| [kindleboy](https://github.com/showx/kindleboy) | Game Boy on Kindle KT3: touch controls and save states; based on [KindleBoy](https://github.com/itsParassharma/KindleBoy) |
+| [ScreenshotPaper](https://github.com/showx/ScreenshotPaper) | macOS screenshot stickers: capture a region or window, pin, move, and zoom |
+| [phpspiderman / gospider](https://github.com/showx/phpspiderman) | Go crawler for HTML and JSON APIs, with SQLite storage and CSV/JSONL export |
+| [TcpShow](https://github.com/showx/TcpShow) | Native desktop HTTP/HTTPS traffic inspector for PC and phone traffic |
+| [passwordli](https://github.com/showx/passwordli) | Local password and document-link manager with an encrypted vault and 1Password import |
+| [blogshow](https://github.com/showx/blogshow) | Desktop Markdown editor with live preview and static-site publishing to GitHub Pages |
+| [WeixinClawBot](https://github.com/showx/WeixinClawBot) | WeChat ClawBot desktop app: scheduled messages, command/API results, and browser analysis |
 | [gitshow](https://github.com/showx/gitshow) | Windows Git client: stage, diff, commit, history, push |
-| [WeixinClawBot](https://github.com/showx/WeixinClawBot) | Desktop WeChat sender via iLink ClawBot, with scheduled jobs |
-| [tipshow](https://github.com/showx/tipshow) | Host monitor CLI, plus a always-on Rust HUD |
-| [ClashShow](https://github.com/showx/ClashShow) | Slim Clash-compatible proxy: HTTP/SOCKS5 and rule routing |
-| [pdf2img](https://github.com/showx/pdf2img) | Windows GUI: PDF to images, plus image compression |
-| [TcpShow](https://github.com/showx/TcpShow) | HTTP/HTTPS sniffer, Charles-style, native desktop |
-| [anywaycms](https://github.com/showx/anywaycms) | Multi-site CMS: one admin, many domains (Go + Vue) |
-| [compareshow](https://github.com/showx/compareshow) | Native folder diff for local and SFTP |
+| [tipshow](https://github.com/showx/tipshow) | System monitor CLI + Rust HUD for processes, app traffic, and ports |
 
 ---
 
 ## The `*show` series
 
-One capability per repo. Names end with `show`.
+Small tools and experiments, mostly named `*show`.
 
 **Frameworks**
 
@@ -79,6 +93,7 @@ One capability per repo. Names end with `show`.
 
 **Ops**
 
+- [GuardShow](https://github.com/showx/GuardShow) · [dockerfile](https://github.com/showx/dockerfile)
 - [valilnmp](https://github.com/showx/valilnmp) · [cronshow](https://github.com/showx/cronshow) · [dockershow](https://github.com/showx/dockershow)
 - [ClashShow](https://github.com/showx/ClashShow) · [tipshow](https://github.com/showx/tipshow) · [TcpShow](https://github.com/showx/TcpShow)
 - [jenshow](https://github.com/showx/jenshow) · [monitorshow](https://github.com/showx/monitorshow) · [servershow](https://github.com/showx/servershow) · [statshow](https://github.com/showx/statshow) · [cmdshow](https://github.com/showx/cmdshow)
@@ -87,6 +102,7 @@ One capability per repo. Names end with `show`.
 
 - [mysqlshow](https://github.com/showx/mysqlshow) · [redisshow](https://github.com/showx/redisshow) · [kafkashow](https://github.com/showx/kafkashow)
 - [mongox](https://github.com/showx/mongox) · [ipshow](https://github.com/showx/ipshow) · [diskshow](https://github.com/showx/diskshow) · [pdf2img](https://github.com/showx/pdf2img)
+- [phpspiderman / gospider](https://github.com/showx/phpspiderman)
 
 **Chat / work**
 
@@ -96,16 +112,18 @@ One capability per repo. Names end with `show`.
 
 - [aishow](https://github.com/showx/aishow) · [RagShow](https://github.com/showx/RagShow) · [LoraShow](https://github.com/showx/LoraShow) · [agentshow](https://github.com/showx/agentshow) · [ocrshow](https://github.com/showx/ocrshow)
 - [PocketShow](https://github.com/showx/PocketShow) · [espshow](https://github.com/showx/espshow) · [EditingShow](https://github.com/showx/EditingShow) · [AiKof97](https://github.com/showx/AiKof97)
+- [kindleboy](https://github.com/showx/kindleboy)
 
 **Desktop**
 
+- [ScreenshotPaper](https://github.com/showx/ScreenshotPaper) · [passwordli](https://github.com/showx/passwordli) · [blogshow](https://github.com/showx/blogshow)
 - [gitshow](https://github.com/showx/gitshow) · [TcpShow](https://github.com/showx/TcpShow) · [compareshow](https://github.com/showx/compareshow) · [androidshow](https://github.com/showx/androidshow) · [PhoneGroupShow](https://github.com/showx/PhoneGroupShow)
 - [PokerShow](https://github.com/showx/PokerShow) · [gameshow](https://github.com/showx/gameshow) · [GameReleaseSdk](https://github.com/showx/GameReleaseSdk)
 
 **Also**
 
-- [frontshow](https://github.com/showx/frontshow) · [toolshow](https://github.com/showx/toolshow) · [passwordli](https://github.com/showx/passwordli)
-- [phpspiderman](https://github.com/showx/phpspiderman) · [phpdetection](https://github.com/showx/phpdetection) · [vimshow](https://github.com/showx/vimshow) · [blogshow](https://github.com/showx/blogshow)
+- [frontshow](https://github.com/showx/frontshow) · [toolshow](https://github.com/showx/toolshow)
+- [phpdetection](https://github.com/showx/phpdetection) · [vimshow](https://github.com/showx/vimshow)
 
 ---
 
@@ -113,6 +131,7 @@ One capability per repo. Names end with `show`.
 
 ![Go](https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white)
 ![Rust](https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white)
+![C](https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=black)
 ![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![Vue](https://img.shields.io/badge/Vue-4FC08D?style=flat-square&logo=vuedotjs&logoColor=white)
@@ -121,7 +140,4 @@ One capability per repo. Names end with `show`.
 ![Swift](https://img.shields.io/badge/Swift-F05138?style=flat-square&logo=swift&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
 
-<p>
-  <img src="https://github-readme-stats.vercel.app/api?username=showx&show_icons=true&theme=transparent&hide_border=true&count_private=true" height="165" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=showx&layout=compact&theme=transparent&hide_border=true" height="165" />
-</p>
+[Browse all repositories →](https://github.com/showx?tab=repositories)
